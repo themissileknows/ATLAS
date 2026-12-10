@@ -24,7 +24,7 @@ Mit welchen Regeln und unter welchen Bedingungen die Ausbildung verlaufen soll, 
 - Alle ausbildenden Betriebe sind hieran gebunden.
 
 Hier befinden sich Regelungen über:
-- [[Gesamtscript#Der Ausbildungsvertrag|Berufsausbildungsvertrag]]
+- [[Gesamtscript#Der Ausbildungsvertrag|Berufsausbildungsvertrag]] []()
 - Pflichten von Ausbilder und Azubi
 - Vergütung
 - Beginn und Beendigung des Berufsausbildungsverhältnisses
