@@ -81,7 +81,7 @@ Umfangreichere Angebot benötigen u.U. deutlich länger
 ##### Formel:
 
 **Listeneinkaufspreis**, brutto
-	− Umsatzsteuer (19%)
+	− Umsatzsteuer (19%) (brutto ÷ 1,19) 
 	= **Listeneinkaufspreis**, netto
 		− Lieferantenrabatt (%)
 		= **Zieleinkaufspreis**
